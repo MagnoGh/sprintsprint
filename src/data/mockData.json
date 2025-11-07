@@ -1,0 +1,136 @@
+{
+  "teams": [
+    {
+      "id": 1,
+      "name": "Corinthians Feminino",
+      "points": 2850,
+      "position": 1,
+      "change": "+2",
+      "logo": "🏆",
+      "founded": 1997,
+      "city": "São Paulo",
+      "titles": 15
+    },
+    {
+      "id": 2,
+      "name": "Palmeiras Feminino",
+      "points": 2780,
+      "position": 2,
+      "change": "-1",
+      "logo": "🌴",
+      "founded": 1996,
+      "city": "São Paulo",
+      "titles": 12
+    },
+    {
+      "id": 3,
+      "name": "São Paulo Feminino",
+      "points": 2720,
+      "position": 3,
+      "change": "+1",
+      "logo": "⚪",
+      "founded": 1997,
+      "city": "São Paulo",
+      "titles": 8
+    }
+  ],
+  "players": [
+    {
+      "id": 1,
+      "name": "Marta",
+      "team": "Orlando Pride",
+      "points": 95,
+      "position": 1,
+      "change": "+1",
+      "goals": 112,
+      "assists": 45,
+      "nationality": "Brasil"
+    },
+    {
+      "id": 2,
+      "name": "Debinha",
+      "team": "Kansas City Current",
+      "points": 92,
+      "position": 2,
+      "change": "-1",
+      "goals": 87,
+      "assists": 52,
+      "nationality": "Brasil"
+    },
+    {
+      "id": 3,
+      "name": "Adriana",
+      "team": "Orlando Pride",
+      "points": 89,
+      "position": 3,
+      "change": "+2",
+      "goals": 78,
+      "assists": 38,
+      "nationality": "Brasil"
+    }
+  ],
+  "stats": {
+    "totalTeams": 156,
+    "activePlayers": 2847,
+    "matchesToday": 12,
+    "engagement": 24
+  },
+  "socialPosts": [
+    {
+      "id": 1,
+      "user": "Marta Silva",
+      "avatar": "⚽",
+      "time": "2h",
+      "type": "player",
+      "verified": true,
+      "content": "Acabou de sair do treino! Time feminino cada vez mais forte 💪💜",
+      "likes": 145,
+      "comments": 32,
+      "shares": 12
+    },
+    {
+      "id": 2,
+      "user": "Corinthians Feminino",
+      "avatar": "🏆",
+      "time": "3h",
+      "type": "organization",
+      "verified": true,
+      "content": "VITÓRIA! 3x1 contra o Palmeiras! Que atuação incrível das nossas guerreiras! 🖤🤍",
+      "likes": 287,
+      "comments": 89,
+      "shares": 45
+    }
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "name": "Futebol Feminino SP",
+      "members": "2.3k",
+      "isJoined": true,
+      "description": "Comunidade de futebol feminino de São Paulo"
+    },
+    {
+      "id": 2,
+      "name": "Técnicas e Táticas",
+      "members": "1.8k",
+      "isJoined": false,
+      "description": "Discussões sobre técnicas e táticas do futebol"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "name": "Campeonato Feminino SP",
+      "date": "2024-09-20",
+      "location": "Pacaembu, SP",
+      "participants": 145
+    },
+    {
+      "id": 2,
+      "name": "Pelada Feminina",
+      "date": "2024-09-25",
+      "location": "Vila Madalena, SP",
+      "participants": 32
+    }
+  ]
+}
